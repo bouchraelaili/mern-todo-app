@@ -28,7 +28,7 @@ Application de gestion de tâches full-stack construite avec la stack MERN.
 ![Login](screenshots/Login.PNG)
 
 ### To-Do List
-![Todo List](screenshots/TO-List.PNG)
+![Todo List](screenshots/TodoList.PNG)
 
 ##  Installation
 
